@@ -4,28 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All Products - RedStore</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght#300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
     <div class="container">
     <div class="navbar">
         <div class="logo">
-            <img src="objects/logo.png" width="125px">
+            <a href="products.html"><img src="objects/logo.png" width="125px"></a>
         </div>
         <nav>
             <ul id="MenuItems">
-                <li><a href="index.html">Home</a></li> 
                 <li><a href="products.html">Products</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
                 <li><a href="account.html">Account</a></li>
             </ul>
         </nav>
-        <img src="objects/cart.png" width="30px" height="30px">
+        <div class="nav-icons" style="display: flex; align-items: center;">
+            <a href="contact.html" style="margin-right: 15px;">
+                <img src="objects/contact-icon.png" width="30px" height="30px">
+            </a>
+            <a href="cart.html" class="cart-container">
+                <img src="objects/cart.png" width="30px" height="30px">
+                <span id="cart-count">0</span>
+            </a>
+        </div>
         <img src="objects/menu.png" class="menu-icon" onclick="menutoggle()">
     </div>
+    <div class="small-container">
+        <a href="javascript:history.back()" class="back-btn"><i class="fa fa-arrow-left"></i> Back</a>
     </div>
 
 <!------ account-page ------>
@@ -139,5 +148,6 @@
     }
 </script>
 
+<script src="main.js"></script>
 </body>
 </html>

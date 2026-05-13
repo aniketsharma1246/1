@@ -4,28 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>All Products - RedStore</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght#300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
     <div class="container">
     <div class="navbar">
         <div class="logo">
-            <img src="objects/logo.png" width="125px">
+            <a href="products.html"><img src="objects/logo.png" width="125px"></a>
         </div>
         <nav>
             <ul id="MenuItems">
-                <li><a href="index.html">Home</a></li> 
                 <li><a href="products.html">Products</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
                 <li><a href="account.html">Account</a></li>
             </ul>
         </nav>
-        <img src="objects/cart.png" width="30px" height="30px">
+        <div class="nav-icons" style="display: flex; align-items: center;">
+            <a href="contact.html" style="margin-right: 15px;">
+                <img src="objects/contact-icon.png" width="30px" height="30px">
+            </a>
+            <a href="cart.html" class="cart-container">
+                <img src="objects/cart.png" width="30px" height="30px">
+                <span id="cart-count">0</span>
+            </a>
+        </div>
         <img src="objects/menu.png" class="menu-icon" onclick="menutoggle()">
     </div>
+    <div class="small-container">
+        <a href="javascript:history.back()" class="back-btn"><i class="fa fa-arrow-left"></i> Back</a>
     </div>
 
 <!------ cart items details ------>
@@ -43,61 +52,69 @@
                     <img src="objects/buy-1.jpg">
                     <div>
                         <p>Red Printed Tshirt</p>
-                        <small>Price: $50.00</small>
+                        <small>Price: ₹799.00</small>
                         <br>
                         <a href="">Remove</a>
                     </div>
                 </div>
             </td>
             <td><input type="number" value="1"></td>
-            <td>$50.00</td>
+            <td>₹799.00</td>
         </tr>
         <tr>
             <td>
                 <div class="cart-info">
                     <img src="objects/buy-2.jpg">
                     <div>
-                        <p>Red Printed Tshirt</p>
-                        <small>Price: $75.00</small>
+                        <p>HRX Sports Shoes</p>
+                        <small>Price: ₹2,499.00</small>
                         <br>
                         <a href="">Remove</a>
                     </div>
                 </div>
             </td>
             <td><input type="number" value="1"></td>
-            <td>$75.00</td>
+            <td>₹2,499.00</td>
         </tr>
         <tr>
             <td>
                 <div class="cart-info">
                     <img src="objects/buy-3.jpg">
                     <div>
-                        <p>Red Printed Tshirt</p>
-                        <small>Price: $75.00</small>
+                        <p>Grey Trackpants</p>
+                        <small>Price: ₹1,299.00</small>
                         <br>
                         <a href="">Remove</a>
                     </div>
                 </div>
             </td>
             <td><input type="number" value="1"></td>
-            <td>$75.00</td>
+            <td>₹1,299.00</td>
         </tr>
     </table>
     <div class="total-price">
         <table>
             <tr>
                 <td>Subtotal</td>
-                <td>$200.00</td>
+                <td>₹4,597.00</td>
             </tr>
             <tr>
                 <td>Tax</td>
-                <td>$30.00</td>
+                <td>₹827.00</td>
             </tr>
             <tr>
                 <td>Total</td>
-                <td>$230.00</td>
+                <td>₹5,424.00</td>
             </tr>
         </table>
+    </div>
+    
+    <div class="checkout-section">
+        <div class="payment-methods">
+            <p>Secure Payment Methods:</p>
+            <img src="objects/payments.png" alt="Payment Methods">
+        </div>
+        <a href="#" class="btn checkout-btn" onclick="processCheckout()">Proceed to Checkout &#8594;</a>
     </div>
 </div>
 
@@ -159,5 +176,6 @@
     }
 </script>
 
+<script src="main.js"></script>
 </body>
 </html>

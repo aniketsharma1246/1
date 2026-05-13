@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RedStore | Ecommerce WEbsite Design</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght#300;400;500;600;700&display=swap"rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
 </head>
 <body>
@@ -13,25 +13,32 @@
     <div class="container">
     <div class="navbar">
         <div class="logo">
-            <a href="index.html"><img src="objects/logo.png" width="125px"></a>
+            <a href="products.html"><img src="objects/logo.png" width="125px"></a>
         </div>
         <nav>
             <ul id="MenuItems">
-                <li><a href="index.html">Home</a></li> 
                 <li><a href="products.html">Products</a></li>
-                <li><a href="">About</a></li>
-                <li><a href="">Contact</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
                 <li><a href="account.html">Account</a></li>
             </ul>
         </nav>
-        <a href="cart.html"><img src="objects/cart.png" width="30px" height="30px"></a>
+        <div class="nav-icons" style="display: flex; align-items: center;">
+            <a href="contact.html" style="margin-right: 15px;">
+                <img src="objects/contact-icon.png" width="30px" height="30px">
+            </a>
+            <a href="cart.html" class="cart-container">
+                <img src="objects/cart.png" width="30px" height="30px">
+                <span id="cart-count">0</span>
+            </a>
+        </div>
         <img src="objects/menu.png" class="menu-icon" onclick="menutoggle()">
     </div>
     <div class="row">
         <div class="col-2">
             <h1>Give Your Workout<br>A New Style</h1>
             <p>Success isn't always about greatness. It's about consistency. Consistent<br>hard work gains success. Greatness will come.</p>
-            <a href="" class="btn">Exlore Now &#8594</a>
+            <a href="products.html" class="btn">Explore Now &#8594;</a>
         </div>
         <div class="col-2">
             <img src="objects/image1.png">
@@ -73,11 +80,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹799.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-2.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>HRX Sports Shoes</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -85,11 +93,12 @@
                 <i class="fa fa-star-half-o"></i>
                 <i class="fa fa-star"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹2,499.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-3.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Grey Trackpants</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -97,11 +106,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-half-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹1,299.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-4.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Blue Polo T-Shirt</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -109,14 +119,15 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹999.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
     </div>
     <h2 class="title">Latest Products</h2>
     <div class="row">
         <div class="col-4">
             <img src="objects/product-5.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Puma Lifestyle Shoes</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -124,11 +135,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹3,299.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-6.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Black Printed T-Shirt</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -136,11 +148,12 @@
                 <i class="fa fa-star-half-o"></i>
                 <i class="fa fa-star"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹699.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-7.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>HRX Cotton Socks</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -148,11 +161,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-half-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹349.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-8.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Fossil Men's Watch</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -160,13 +174,14 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹8,995.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
     </div>
     <div class="row">
         <div class="col-4">
             <img src="objects/product-9.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Roadstar Men Shoes</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -174,11 +189,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹2,199.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-10.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>HRX Smart Fitness Band</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -186,11 +202,12 @@
                 <i class="fa fa-star-half-o"></i>
                 <i class="fa fa-star"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹1,799.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-11.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Grey Running Shoes</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -198,11 +215,12 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-half-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹1,899.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
         <div class="col-4">
             <img src="objects/product-12.jpg">
-            <h4>Red Printed T-Shirt</h4>
+            <h4>Black Sports Trackpants</h4>
             <div class="rating">
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star"></i>
@@ -210,7 +228,8 @@
                 <i class="fa fa-star"></i>
                 <i class="fa fa-star-o"></i>
             </div>
-            <p>$50.00</p>
+            <p>₹1,199.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
         </div>
     </div>
 </div>
@@ -233,53 +252,6 @@
     </div>
 </div>
 
-<!------ testimonial ------>
-
-<div class="testinomial">
-    <div class="small-container">
-        <div class="row">
-            <div class="col-3">
-                <i class="fa fa-quote-left"></i>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro consectetur accusantium, at consequatur laudantium eaque necessitatibus.</p>
-                <div class="rating">
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star-o"></i>
-                </div>
-                <img src="user-1.png">
-                <h3>Seam Parker</h3>
-            </div>
-            <div class="col-3">
-                <i class="fa fa-quote-left"></i>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro consectetur accusantium, at consequatur laudantium eaque necessitatibus.</p>
-                <div class="rating">
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star-o"></i>
-                </div>
-                <img src="objects/user-2.png">
-                <h3>Mike Smith</h3>
-            </div>
-            <div class="col-3">
-                <i class="fa fa-quote-left"></i>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro consectetur accusantium, at consequatur laudantium eaque necessitatibus.</p>
-                <div class="rating">
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star"></i>
-                    <i class="fa fa-star-o"></i>
-                </div>
-                <img src="objects/user-3.png">
-                <h3>Mobel Joe</h3>
-            </div>
-        </div>
-    </div>
-</div>
 
 <!------ Brands ------>
 
@@ -362,5 +334,6 @@
             }
     }
 </script>
+<script src="main.js"></script>
 </body>
 </html>

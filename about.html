@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RedStore | Ecommerce WEbsite Design</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<div class="header">
+    <div class="container">
+    <div class="navbar">
+        <div class="logo">
+            <a href="products.html"><img src="objects/logo.png" width="125px"></a>
+        </div>
+        <nav>
+            <ul id="MenuItems">
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="account.html">Account</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons" style="display: flex; align-items: center;">
+            <a href="contact.html" style="margin-right: 15px;">
+                <img src="objects/contact-icon.png" width="30px" height="30px">
+            </a>
+            <a href="cart.html" class="cart-container">
+                <img src="objects/cart.png" width="30px" height="30px">
+                <span id="cart-count">0</span>
+            </a>
+        </div>
+        <img src="objects/menu.png" class="menu-icon" onclick="menutoggle()">
+    </div>
+    <div class="small-container">
+        <a href="javascript:history.back()" class="back-btn"><i class="fa fa-arrow-left"></i> Back</a>
+    </div>
+    <div class="row">
+        <div class="col-2">
+            <h1>About RedStore<br>A New Style</h1>
+            <p>RedStore is a modern e-commerce platform designed to provide
+                the best quality products at affordable prices. We focus on
+                delivering a seamless shopping experience with trending fashion,
+                footwear, and accessories.</p> <br>
+            <p> Our mission is to bring style and comfort together while ensuring
+                customer satisfaction. We believe in consistency, quality, and trust.</p>
+            <a href="products.html" class="btn">Explore Now &#8594;</a>
+        </div>
+        <div class="col-2">
+            <img src="objects/image1.png">
+        </div>
+    </div>
+    </div>
+</div>
+
+<!--------- featured categories ---------->
+
+<div class="categories">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-3">
+                <img src="objects/category-1.jpg">
+            </div>
+            <div class="col-3">
+                <img src="objects/category-2.jpg">
+            </div>
+            <div class="col-3">
+                <img src="objects/category-3.jpg">
+            </div>
+            </div>
+    </div>
+</div>
+
+<!--------- featured products ---------->
+
+<div class="small-container">
+    <h2 class="title">Featured Products</h2>
+    <div class="row">
+        <div class="col-4">
+            <a href="product-details.html"><img src="objects/product-1.jpg"></a>
+            <a href="product-details.html"><h4>Red Printed T-Shirt</h4></a>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹799.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-2.jpg">
+            <h4>HRX Sports Shoes</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star"></i>
+            </div>
+            <p>₹2,499.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-3.jpg">
+            <h4>Grey Trackpants</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+            </div>
+            <p>₹1,299.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-4.jpg">
+            <h4>Blue Polo T-Shirt</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹999.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+    </div>
+    <h2 class="title">Latest Products</h2>
+    <div class="row">
+        <div class="col-4">
+            <img src="objects/product-5.jpg">
+            <h4>Puma Lifestyle Shoes</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹3,299.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-6.jpg">
+            <h4>Black Printed T-Shirt</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star"></i>
+            </div>
+            <p>₹699.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-7.jpg">
+            <h4>HRX Cotton Socks</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+            </div>
+            <p>₹349.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-8.jpg">
+            <h4>Fossil Men's Watch</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹8,995.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col-4">
+            <img src="objects/product-9.jpg">
+            <h4>Roadstar Men Shoes</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹2,199.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-10.jpg">
+            <h4>HRX Smart Fitness Band</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <i class="fa fa-star"></i>
+            </div>
+            <p>₹1,799.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-11.jpg">
+            <h4>Grey Running Shoes</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+            </div>
+            <p>₹1,899.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+        <div class="col-4">
+            <img src="objects/product-12.jpg">
+            <h4>Black Sports Trackpants</h4>
+            <div class="rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-o"></i>
+            </div>
+            <p>₹1,199.00</p>
+            <button class="add-to-cart-btn">Add To Cart</button>
+        </div>
+    </div>
+</div>
+
+<!------ Offer ------>
+
+<div class="offer">
+    <div class="small-container">
+        <div class="row">
+            <div class = "col-2">
+                <img src="objects/exclusive.png" class="offer-img">
+            </div>
+            <div class = "col-2">
+                <p>Exclusively Available on RedStore</p>
+                <h1>Smart Band 4</h1>
+                <small>The Mi Smart Band 4 features a 39.9% large (then Mi band 3) AMOLED color full-touch display with adjustable brightness, so everything is clear as can be.</small>
+                <a href="" class="btn">Buy Now &#8594;</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<!------ Brands ------>
+
+<div class="brands">
+    <div class="small-container">
+        <div class="row">
+            <div class="col-5">
+                <img src="objects/logo-godrej.png">
+            </div>
+            <div class="col-5">
+                <img src="objects/logo-oppo.png">
+            </div>
+            <div class="col-5">
+                <img src="objects/logo-coca-cola.png">
+            </div>
+            <div class="col-5">
+                <img src="objects/logo-paypal.png">
+            </div>
+            <div class="col-5">
+                <img src="objects/logo-philips.png">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!------ footer ------>
+<div class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="footer-col-1">
+                <h3>Download Our App</h3>
+                <p>Download App for Android and ios mobile phone.</p>
+                <div class="app-logo">
+                    <img src="objects/play-store.png">
+                    <img src="objects/app-store.png">
+                </div>
+            </div>
+            <div class="footer-col-2">
+                <img src="objects/logo-white.png">
+                <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.</p>
+            </div>
+            <div class="footer-col-3">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Coupon</li>
+                    <li>Blog Post</li>
+                    <li>Return Policy</li>
+                    <li>Jain Affiliate</li>
+                </ul>
+            </div>
+            <div class="footer-col-4">
+                <h3>Useful Links</h3>
+                <ul>
+                    <li>Facebook</li>
+                    <li>Twitter</li>
+                    <li>Instagram</li>
+                    <li>YouTube</li>
+                </ul>
+            </div>
+        </div>
+        <hr>
+        <p class="copyright">Copyright 2020 - Easy Tutorials</p>
+    </div>
+</div>
+<!------ js for toggle menu ------>
+
+<script>
+    var MenuItems = document.getElementById("MenuItems");
+
+    MenuItems.style.maxHeight = "0px";
+
+    function menutoggle(){
+        if(MenuItems.style.maxHeight == "0px")
+            {
+                MenuItems.style.maxHeight = "200px";
+            }
+        else
+            {
+                menuItems.style.maxHeight = "0px";
+            }
+    }
+</script>
+<script src="main.js"></script>
+</body>
+</html>

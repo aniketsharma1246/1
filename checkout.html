@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | RedStore</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <a href="products.html"><img src="objects/logo.png" width="125px"></a>
+            </div>
+            <nav>
+                <ul id="MenuItems">
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="account.html">Account</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons" style="display: flex; align-items: center;">
+                <a href="contact.html" style="margin-right: 15px;">
+                    <img src="objects/contact-icon.png" width="30px" height="30px">
+                </a>
+                <a href="cart.html" class="cart-container">
+                    <img src="objects/cart.png" width="30px" height="30px">
+                    <span id="cart-count">0</span>
+                </a>
+            </div>
+            <img src="objects/menu.png" class="menu-icon" onclick="menutoggle()">
+        </div>
+    </div>
+    <div class="small-container">
+        <a href="javascript:history.back()" class="back-btn"><i class="fa fa-arrow-left"></i> Back</a>
+    </div>
+
+    <!-- Checkout Page -->
+    <div class="small-container checkout-page">
+        <div class="row">
+            <div class="col-2">
+                <form id="checkout-form">
+                    <h2>Shipping Details</h2>
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="text" placeholder="Phone Number" required>
+                    <input type="text" placeholder="Shipping Address" required>
+                    <div class="row">
+                        <div class="col-2"><input type="text" placeholder="City" required></div>
+                        <div class="col-2"><input type="text" placeholder="Pincode" required></div>
+                    </div>
+
+                    <h2 style="margin-top: 30px;">Payment Method</h2>
+                    <div class="payment-options">
+                        <label>
+                            <input type="radio" name="payment" value="card" checked> Credit/Debit Card
+                        </label>
+                        <label>
+                            <input type="radio" name="payment" value="upi"> UPI (Google Pay/PhonePe)
+                        </label>
+                        <label>
+                            <input type="radio" name="payment" value="cod"> Cash on Delivery
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn">Place Order</button>
+                </form>
+            </div>
+            <div class="col-2 order-summary">
+                <h2>Order Summary</h2>
+                <div id="summary-items">
+                    <!-- Items will be injected here -->
+                </div>
+                <hr>
+                <div class="total-price" style="margin-top: 0; width: 100%;">
+                    <table style="width: 100%;">
+                        <!-- Totals will be injected here -->
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col-1">
+                    <h3>Download Our App</h3>
+                    <p>Download App for Android and iOS mobile phone.</p>
+                    <div class="app-logo">
+                        <img src="objects/play-store.png">
+                        <img src="objects/app-store.png">
+                    </div>
+                </div>
+                <div class="footer-col-2">
+                    <img src="objects/logo-white.png">
+                    <p>Our Purpose Is To Sustainably Make the Pleasure and Benefits of Sports Accessible to the Many.</p>
+                </div>
+                <div class="footer-col-3">
+                    <h3>Useful Links</h3>
+                    <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Return Policy</li>
+                        <li>Join Affiliate</li>
+                    </ul>
+                </div>
+                <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                    <ul>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                        <li>YouTube</li>
+                    </ul>
+                </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright 2020 - RedStore</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script>
+        // Specific logic for checkout form
+        document.getElementById('checkout-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            showToast("Placing your order...");
+            
+            setTimeout(() => {
+                showToast("Order Placed Successfully! Thank you for shopping.");
+                localStorage.removeItem('cart');
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 2000);
+            }, 2000);
+        });
+
+        // Render summary items
+        function renderSummary() {
+            const cart = JSON.parse(localStorage.getItem('cart')) || [];
+            const summaryDiv = document.getElementById('summary-items');
+            let subtotal = 0;
+
+            if (cart.length === 0) {
+                summaryDiv.innerHTML = "<p>Your cart is empty.</p>";
+                return;
+            }
+
+            let html = "";
+            cart.forEach(item => {
+                const price = parseFloat(item.price.replace(/[₹,]/g, ''));
+                subtotal += price * item.quantity;
+                html += `
+                    <div class="summary-item" style="display: flex; justify-content: space-between; margin-bottom: 10px;">
+                        <span>${item.name} (x${item.quantity})</span>
+                        <span>${item.price}</span>
+                    </div>
+                `;
+            });
+            summaryDiv.innerHTML = html;
+
+            // Totals
+            const tax = subtotal * 0.18;
+            const total = subtotal + tax;
+            const totalTable = document.querySelector('.total-price table');
+            totalTable.innerHTML = `
+                <tr><td>Subtotal</td><td>₹${subtotal.toLocaleString()}</td></tr>
+                <tr><td>Tax (18% GST)</td><td>₹${tax.toLocaleString()}</td></tr>
+                <tr><td><strong>Total</strong></td><td><strong>₹${total.toLocaleString()}</strong></td></tr>
+            `;
+        }
+        renderSummary();
+    </script>
+</body>
+</html>
